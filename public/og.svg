@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#050505"/>
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="2">
+    <line x1="0" y1="100" x2="1200" y2="100"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="400" x2="1200" y2="400"/>
+    <line x1="0" y1="500" x2="1200" y2="500"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <circle cx="600" cy="315" r="200" fill="none" stroke="#7000ff" stroke-width="8" opacity="0.5"/>
+  <circle cx="600" cy="315" r="150" fill="none" stroke="#00ffcc" stroke-width="4" stroke-dasharray="10 10"/>
+  <circle cx="600" cy="315" r="80" fill="#00ffcc" opacity="0.1"/>
+  <text x="600" y="340" font-family="sans-serif" font-size="72" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="10">NEURO PORTAL</text>
+  <text x="600" y="400" font-family="sans-serif" font-size="24" font-weight="400" fill="#00ffcc" text-anchor="middle" letter-spacing="4">SYSTEM ONLINE</text>
+</svg>
